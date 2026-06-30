@@ -1,0 +1,555 @@
+{
+	"info": {
+		"_postman_id": "38a5046e-c95f-4979-9e78-e8d1148ab1d9",
+		"name": "Lesson 16",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "1911365"
+	},
+	"item": [
+		{
+			"name": "1: Simple requests",
+			"item": [
+				{
+					"name": "GET all data",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/instructions",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"instructions"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Query parameters",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/instructions?carBrandId=1&carModelId=1&page=1",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"instructions"
+							],
+							"query": [
+								{
+									"key": "carBrandId",
+									"value": "1"
+								},
+								{
+									"key": "carModelId",
+									"value": "1"
+								},
+								{
+									"key": "page",
+									"value": "1"
+								}
+							]
+						},
+						"description": "Ось загальна структура URL для GET-запиту з параметрами запиту:\n\n``` antlr4\nhttp://example.com/resource?param1=value1&param2=value2\n\n ```\n\n- `http://example.com/resource` - це адреса ресурсу, до якого ви звертаєтесь.\n- `param1=value1` та `param2=value2` - це пари ключ-значення параметрів запиту.\n    \n\nПараметри запиту розділяються символом \"&\". Кожна пара ключ-значення виглядає як `ключ=значення`.\n\nНаприклад, якщо ви хочете зробити GET-запит до ресурсу `/api/users`, передаючи параметри `name` та `age`, URL може виглядати так:\n\n``` antlr4\nhttp://example.com/api/users?name=John&age=30\n\n ```\n\nУ цьому випадку, сервер отримає запит із параметрами `name=John` та `age=30`, і може використовувати їх для обробки запиту та відповіді з відповідними даними."
+					},
+					"response": []
+				},
+				{
+					"name": "Path variable",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/cars/brands/1",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"cars",
+								"brands",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Path variable another option",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/cars/brands/:id",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"cars",
+								"brands",
+								":id"
+							],
+							"variable": [
+								{
+									"key": "id",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Visualization response",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://ithillel.ua/",
+							"protocol": "https",
+							"host": [
+								"ithillel",
+								"ua"
+							],
+							"path": [
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Visualization response 2",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"var template = `\r",
+									"<style type=\"text/css\">\r",
+									"    .tftable {font-size:14px;color:#333333;width:100%;border-width: 1px;border-color: #87ceeb;border-collapse: collapse;}\r",
+									"    .tftable th {font-size:18px;background-color:#87ceeb;border-width: 1px;padding: 8px;border-style: solid;border-color: #87ceeb;text-align:left;}\r",
+									"    .tftable tr {background-color:#ffffff;}\r",
+									"    .tftable td {font-size:14px;border-width: 1px;padding: 8px;border-style: solid;border-color: #87ceeb;}\r",
+									"    .tftable tr:hover {background-color:#e0ffff;}\r",
+									"</style>\r",
+									"\r",
+									"<table class=\"tftable\" border=\"1\">\r",
+									"    <tr>\r",
+									"        <th>ID</th>\r",
+									"        <th>Filename</th>\r",
+									"        <th>Description</th>\r",
+									"        <th>Car Brand ID</th>\r",
+									"        <th>Car Model ID</th>\r",
+									"    </tr>\r",
+									"    \r",
+									"    {{#each response.data}}\r",
+									"        <tr>\r",
+									"            <td>{{id}}</td>\r",
+									"            <td>{{filename}}</td>\r",
+									"            <td>{{description}}</td>\r",
+									"            <td>{{carBrandId}}</td>\r",
+									"            <td>{{carModelId}}</td>\r",
+									"        </tr>\r",
+									"    {{/each}}\r",
+									"</table>\r",
+									"`;\r",
+									"\r",
+									"function constructVisualizerPayload() {\r",
+									"    return { response: pm.response.json() }\r",
+									"}\r",
+									"\r",
+									"pm.visualizer.set(template, constructVisualizerPayload());"
+								],
+								"type": "text/javascript"
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/instructions",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"instructions"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Format-data-request",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Test",
+									"type": "text"
+								},
+								{
+									"key": "lastName",
+									"value": "Test",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "test1234@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "Test!123",
+									"type": "text"
+								},
+								{
+									"key": "repeatPassword",
+									"value": "Test!123",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/auth/signup",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"auth",
+								"signup"
+							]
+						},
+						"description": "**multipart/form-data**:\n\n- Цей тип кодування даних використовується для надсилання бінарних даних, файлів та текстових даних одночасно. Дані розбиваються на різні частини (parts), кожна з яких має свій власний `Content-Type`. Цей тип кодування даних дозволяє надсилати файли на сервер.\n- Зазвичай використовується при завантаженні файлів на сервер через HTTP POST-запити."
+					},
+					"response": []
+				},
+				{
+					"name": "Upload file format-data",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "fileName",
+									"type": "file",
+									"src": "/C:/Users/Asus/Downloads/git-pull-vs-git-fetch.png"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://postman-echo.com/post",
+							"protocol": "https",
+							"host": [
+								"postman-echo",
+								"com"
+							],
+							"path": [
+								"post"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Upload file format-data with JSON body",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "fileName",
+									"type": "file",
+									"src": "/C:/Users/Asus/Downloads/git-pull-vs-git-fetch.png"
+								},
+								{
+									"key": "data",
+									"value": "{\"name\":\"Test\"}",
+									"contentType": "application/json",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://postman-echo.com/post",
+							"protocol": "https",
+							"host": [
+								"postman-echo",
+								"com"
+							],
+							"path": [
+								"post"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Upload file binary",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "file",
+							"file": {
+								"src": "/C:/Users/Asus/Downloads/pdf-test.pdf"
+							}
+						},
+						"url": {
+							"raw": "https://postman-echo.com/post",
+							"protocol": "https",
+							"host": [
+								"postman-echo",
+								"com"
+							],
+							"path": [
+								"post"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "x-www-form-urlencoded",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "name",
+									"value": "Test",
+									"type": "text"
+								},
+								{
+									"key": "lastName",
+									"value": "Test",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "qwertyds@gmail.coma",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "Test!123",
+									"type": "text"
+								},
+								{
+									"key": "repeatPassword",
+									"value": "Test!123",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/auth/signup",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"auth",
+								"signup"
+							]
+						},
+						"description": "**application/x-www-form-urlencoded**:\n\n- Цей тип кодування даних використовується для передачі даних у вигляді рядків, де дані кодуються у форматі `ключ=значення`. Кожна пара `ключ=значення` розділяється символом `&`, а пробіли замінюються символами або `+`.\n- Цей тип кодування даних часто використовується при передачі даних з HTML-форм на сервер (наприклад, при надсиланні даних з\n    )."
+					},
+					"response": []
+				},
+				{
+					"name": "Json body",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"John\",\r\n  \"lastName\": \"Dou\",\r\n  \"email\": \"test@test.com\",\r\n  \"password\": \"Qwerty12345\",\r\n  \"repeatPassword\": \"Qwerty12345\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/auth/signup",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"auth",
+								"signup"
+							]
+						},
+						"description": "JSON (або JavaScript Object Notation) - це легкий формат обміну даними, який використовується для представлення структурованих даних. JSON дозволяє представити дані у вигляді об'єктів та масивів, що добре читаються як для людей, так і для програм.\n\nОсновні характеристики JSON:\n\nСинтаксис об'єкту: Об'єкти JSON подаються у фігурних дужках {} і містять пари \"ключ: значення\". Ключі повинні бути рядками, а значення можуть бути строками, числами, булевими значеннями, об'єктами, масивами або null.  \n\n``` json\n\n{\n  \"name\": \"John\",\n  \"age\": 30,\n  \"isStudent\": false\n}\n\n ```"
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "2. Headers",
+			"item": [
+				{
+					"name": "Create user",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n  \"name\": \"John\",\r\n  \"lastName\": \"Dou\",\r\n  \"email\": \"test@test.com\",\r\n  \"password\": \"Qwerty12345\",\r\n  \"repeatPassword\": \"Qwerty12345\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://qauto.forstudy.space/api/auth/signup",
+							"protocol": "https",
+							"host": [
+								"qauto",
+								"forstudy",
+								"space"
+							],
+							"path": [
+								"api",
+								"auth",
+								"signup"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
